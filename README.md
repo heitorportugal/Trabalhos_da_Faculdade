@@ -1,8 +1,8 @@
 # Trabalhos_da_Faculdade
 
-Aqui coloco trabalhos e exercícios da faculdade
+###Aqui coloco trabalhos e exercícios da faculdade
 
-Exercício 1 - Selection Sort é um algoritmo de ordenação baseado na ideia de encontrar, a cada iteração, o
+_*Exercício 1*_ - Selection Sort é um algoritmo de ordenação baseado na ideia de encontrar, a cada iteração, o
 menor elemento do vetor não ordenado e trocá-lo com o elemento na posição corrente. Repetindo
 esse processo para todas as posições do vetor, obtém-se a sequência ordenada.
 Implemente um programa que recebe um vetor de números inteiros desordenado e o ordene
